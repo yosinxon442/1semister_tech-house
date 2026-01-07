@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="../styles/companints.css">
+  <link rel="stylesheet" href="../styles/detail.css">
+</head>
+
+<body>
+  <div class="container">
+    <header>
+      <h1><span class="head_spn">Tech</span>House</h1>
+
+      <div class="navbar">
+        <ul class="nav_ul">
+          <li><a href="/index.html">Home</a></li>
+          <li><a href="/pages/about.html">About</a></li>
+          <li><a href="/pages/products.html">Mahsulotlar</a></li>
+          <li><a href="/pages/history.html">Tarix</a></li>
+        </ul>
+
+        <div class="nav_search">
+          <input type="text" placeholder="search">
+        </div>
+        <a href="/pages/like.html">
+          <div class="like">
+            <i class="fa-solid fa-heart" style="color: #ff0000;"></i>
+          </div>
+        </a>
+        <a href="/pages/wishlist.html">
+          <div class="like">
+            <i class="fa-solid fa-cart-shopping" style="color: #74C0FC;"></i>
+          </div>
+        </a>
+      </div>
+
+
+      <div class="menu-btn">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+    </header>
+
+    <div class="detail_page fodein">
+        <div class="cont_detail_left">
+            <img src="../imgs/kirmashina_detail.webp" alt="">
+        </div>
+
+        <div class="cont_detail_right">
+            <h1>kir mashina</h1>
+            <p>
+                Ushbu kir mashina zamonaviy dizayn va qulay funksiyalar bilan jihozlangan. Kiyimlarni tez, sifatli va ehtiyotkorlik bilan yuvishni ta’minlaydi. Avtomatik yuvish, chayish va siqish rejimlari mavjud bo‘lib, kundalik foydalanish uchun juda qulay. Kam elektr va suv sarflashi sababli iqtisodiy hisoblanadi. Uy sharoitida uzoq muddat xizmat qilish uchun mo‘ljallangan va ishonchli tanlovdir.
+            </p>
+            <div class="cont_btn_like_wish">
+                <button class="buy_btn">sotib olish</button>
+                <button class="detail_wishlist_btn">savat <i class="fa-solid fa-cart-shopping" style="color: #ffffff;"></i></button>
+                <button class="detail_like_btn">like <i class="fa-solid fa-heart" style="color: #ffffff;"></i></button>
+            </div>
+
+            <div class="img_com_box">
+                <div class="img_con">
+                    <img src="../imgs/imgs_com.webp" alt="">
+                <img src="../imgs/imgcom3.webp" alt="">
+                <img src="../imgs/imgcom_2.webp" alt="">
+                </div>
+
+                <div class="colum-retings">
+                    <div class="reting">
+                        <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+                        <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+                        <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+                        <i class="fa-solid fa-star" style="color: #FFD43B;"></i>
+                        <i class="fa-regular fa-star" style="color: #b2d2c8;"></i>
+                    </div>
+                    <div class="price">
+                        <p>1.999.000 so'm <span class="price_old">2.900.000 so'm</span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+      <div class="footer-top">
+        <div class="footer-box">
+          <h2 class="footer-logo"><span class="head_spn">Tech</span>House</h2>
+          <p>Eng sifatli texnika va elektronika mahsulotlari faqat bizda.</p>
+        </div>
+
+        <div class="footer-box">
+          <h3>Menu</h3>
+          <ul>
+            <li><a href="/index.html">Home</a></li>
+            <li><a href="/pages/about.html">About</a></li>
+            <li><a href="./pages/products.html">Mahsulotlar</a></li>
+            <li><a href="/pages/history.html">Tarix</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-box">
+          <h3>Aloqa</h3>
+          <p><i class="fa-solid fa-phone"></i> +998 90 123 45 67</p>
+          <p><i class="fa-solid fa-envelope"></i> info@techhouse.uz</p>
+          <p><i class="fa-solid fa-location-dot"></i> Tashkent, Uzbekistan</p>
+        </div>
+
+        <div class="footer-box">
+          <h3>Ijtimoiy tarmoqlar</h3>
+          <div class="footer-social">
+            <a href="#"><i class="fa-brands fa-telegram"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 TechHouse. Barcha huquqlar himoyalangan.</p>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    const menuBtn = document.querySelector('.menu-btn');
+    const navbar = document.querySelector('.navbar');
+
+    menuBtn.addEventListener('click', () => {
+      navbar.classList.toggle('active');
+    });
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,120 @@
+.cont-like {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 300px;
+    padding: 20px;
+  }
+
+  .like_cards{
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    padding: 40px;
+    gap: 30px;
+  }
+  
+  .like-card {
+    background-color: rgba(0, 110, 255, 0.075);
+    color: #fff;
+    padding: 30px;
+    border-radius: 20px;
+    width: 100%;
+    margin:0 40px;
+    text-align: center;
+    border: 2px solid #ff3c00;
+    box-shadow: 0 3px 5px 7px #ff3c001e;
+  }
+  
+  .like-card h2 {
+    margin-bottom: 15px;
+    font-size: 28px;
+  }
+  
+  .like-card p {
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+  }
+  
+  .like-card button {
+    background-color: #ff4500;
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s;
+  }
+  
+  .like-card button:hover {
+    background-color: #c83c09;
+    transition: all 0.3s;
+    transform: translateY(-4px);
+  }
+
+  .menu-btn {
+    display: none;
+    font-size: 24px;
+    color: #fff;
+    cursor: pointer;
+  }
+  
+  @media (max-width: 1024px) {
+    .nav_search input {
+      width: 180px;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    header {
+      padding: 15px 20px;
+    }
+  
+    .menu-btn {
+      display: block;
+    }
+
+    .like_cards{
+      justify-content: center;
+    }
+  
+    .navbar {
+      position: absolute;
+      top: 100%;
+      left: 0;
+      width: 100%;
+      background-color: rgba(36, 53, 76, 0.95);
+      flex-direction: column;
+      gap: 20px;
+      padding: 20px 0;
+      display: none;
+    }
+  
+    .navbar.active {
+      display: flex;
+    }
+  
+    .nav_ul {
+      flex-direction: column;
+      gap: 20px;
+    }
+  
+    .nav_search input {
+      width: 90%;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    header h1 {
+      font-size: 22px;
+    }
+  
+    .like {
+      padding: 6px;
+      font-size: 18px;
+    }
+  }
+  
